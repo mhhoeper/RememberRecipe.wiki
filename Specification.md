@@ -1,5 +1,5 @@
 # Project Specification
-This page contains the specification for the RememberRecipe android app.
+This page contains the specification for the RememberRecipe android app. The requirements of this specification are marked with the unique id `<tag>_<no>`.
 
 ## User Interface
 
