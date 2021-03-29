@@ -31,8 +31,3 @@ This page contains the specification for the RememberRecipe android app. The req
 ## Documentation
 
 ## Feedback
-
-
-
-Examples of JSON specifications:
-* https://github.com/4chan/4chan-API
