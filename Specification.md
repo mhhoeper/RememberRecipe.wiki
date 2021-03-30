@@ -39,9 +39,9 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Photo_007` Adding a new photo shall be possible by taking one with the device's camera or by choosing one from the gallery.
 
-`Photo_008` The new photo shall be stored to the `add_photo` function of the [[JSON interface]] 
+`Photo_008` The new photo shall be stored to the `add_photo` function of the [[JSON interface]].
 
-`Photo_009` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue in order not to let the user wait and to keep 
+`Photo_009` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue inside the app in order not to let the user wait and to maintain consistency with the database behind the [[JSON interface]].
 
 ### Tags
 `Tags_001` The tags shall be editable.
