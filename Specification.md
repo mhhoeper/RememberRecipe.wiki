@@ -146,6 +146,6 @@ TODO: Automated user interface test for android in Linux possible?
 
 `Doc_003` Each function shall be documented in descriptive text with at least 200 characters. This does not include parameter or variable description.
 
-`Doc_004` Each function description shall include descriptive text of each parameter.
+`Doc_004` Each function description shall include descriptive text for each parameter.
 
 `Doc_005` For ten lines of code shall be documented at an average of 100 characters.
