@@ -20,7 +20,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Title_002` The title shall be stored to the `set_title` function of the [[JSON interface]] at least when focus leaves the element or the app is closed.
 
-`Title_003` The title shall be capable of at least 256 characters.
+`Title_003` The title shall be capable a length of at least 256 characters.
 
 `Title_004` The title shall be stored and displayed in UTF-8.
 
