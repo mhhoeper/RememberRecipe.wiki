@@ -37,7 +37,7 @@ This page contains the specification for the RememberRecipe android app. The req
 ### Photo
 `Photo_001` The photos shall be shown in horizontal order.
 
-'Photo_002` Scrolling the photos horizontally shall be possible by swiping left and right.
+`Photo_002` Scrolling the photos horizontally shall be possible by swiping left and right.
 
 `Photo_003` Clicking a photo shall show its content full screen.
 
@@ -76,7 +76,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Tags_005` The tags shall be stored to the `set_tags` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
 
-`Tags_006' The tags shall be capable of a length of at least 256 characters.
+`Tags_006` The tags shall be capable of a length of at least 256 characters.
 
 ### Rating
 `Rating_001` The rating shall be selectable.
@@ -111,7 +111,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Ingr_005` The ingredients shall be stored to the `set_ingredients` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
 
-`Ingr_006' The ingredients shall be capable of a length of at least 1024 characters.
+`Ingr_006` The ingredients shall be capable of a length of at least 1024 characters.
 
 `Ingr_004` The ingredients shall display four lines.
 
