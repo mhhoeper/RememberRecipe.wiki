@@ -25,6 +25,15 @@ This page contains the specification for the RememberRecipe android app. The req
 `Title_003` The title shall be capable of a length of at least 256 characters.
 
 ### Photo
+`Photo_001` The photos shall be shown in horizontal order.
+
+'Photo_002` Scrolling the photos horizontally shall be possible by swipe.
+
+`Photo_003` Clicking a photo shall show its content full screen.
+
+`Photo_004` Full screen photo display shall support zoom and pan.
+
+`Photo_005` 
 
 ### Tags
 `Tags_001` The tags shall be editable.
@@ -44,9 +53,11 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Rating_002` The rating shall be shown as stars.
 
-`Rating_003` Touching a star sets the appropriate rating.
+`Rating_003` The rating shall allow zero to five stars.
 
-`Rating_004` The rating shall be stored to the `set_rating` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds. 
+`Rating_004` Touching a star sets the appropriate rating.
+
+`Rating_005` The rating shall be stored to the `set_rating` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds. 
 
 ### References
 `Ref_001` The references field shall be editable.
@@ -55,7 +66,9 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Ref_003` The reference field shall be capable of a length of at least 256 characters.
 
-TODO: allow display two lines, scrollable
+`Ref_004` The reference field shall display two lines.
+
+`Ref_005` The reference field shall be scrollable if it contains more text.
 
 ### Ingredients
 `Ingr_001` The ingredients shall be editable.
@@ -70,7 +83,9 @@ TODO: allow display two lines, scrollable
 
 `Ingr_006' The ingredients shall be capable of a length of at least 1024 characters.
 
-TODO: Multi line element, scrollable
+`Ingr_004` The ingredients shall display four lines.
+
+`Ingr_005` The ingredients shall be scrollable if it contains more text.
 
 ## Build Process
 
