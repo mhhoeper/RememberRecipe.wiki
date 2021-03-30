@@ -132,7 +132,7 @@ TODO: Build process completely on Linux from source to APK possible?
 ## Testing
 `Test_001` The test tools shall be open source.
 
-TODO: Automated user interface test for android possible?
+TODO: Automated user interface test for android in Linux possible?
 
 ## Code Metric
 `Code_001` One file of code shall not exceed 100 lines of code.
