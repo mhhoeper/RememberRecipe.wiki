@@ -6,7 +6,7 @@ The following commands are available:
 
 | **Command**                | **Description**                     |
 |:---------------------------|:------------------------------------|
-|`new_set`                   | Initialize new dataset and create `session_id` for further operations. |
+|[`new_set`](#new_set)                   | Initialize new dataset and create `session_id` for further operations. |
 |`set_title`                 | Set title of recipe. |
 |`get_available_tags`        | Get list of known tags. They could be used for auto-completion. |
 |`set_tags`                  | Set tags for recipe. |
