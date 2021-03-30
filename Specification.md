@@ -132,6 +132,8 @@ TODO: Build process completely on Linux from source to APK possible?
 ## Testing
 `Test_001` The test tools shall be open source.
 
+`Test_002` The test shall include usage of [[JSON interface]]. Use the function `read_back_data` for checking correct usage.
+
 TODO: Automated user interface test for android in Linux possible?
 
 ## Code Metric
