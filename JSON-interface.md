@@ -39,10 +39,10 @@ The function returns the `session_id`.
 
 
 ### `set_title`
-| **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
-|:----------------|:-------------------------------------------|
-| **Status 200**  | Content-Type: application/json             |
-|                 | HTTP request type: `POST`                  |
+| **Example URL** | `https://recipe.dns-cloud.net/new/set_title` |
+|:----------------|:---------------------------------------------|
+| **Status 200**  | Content-Type: application/json               |
+|                 | HTTP request type: `POST`                    |
 
 `set_title` saves the title for the recipe.
 
@@ -59,10 +59,10 @@ The function returns the `session_id`.
 
 
 ### `get_available_tags`
-| **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
-|:----------------|:-------------------------------------------|
-| **Status 200**  | Content-Type: application/json             |
-|                 | HTTP request type: `GET`                   |
+| **Example URL** | `https://recipe.dns-cloud.net/new/get_available_tags` |
+|:----------------|:------------------------------------------------------|
+| **Status 200**  | Content-Type: application/json                        |
+|                 | HTTP request type: `GET`                              |
 
 Get available tags to be used for auto-completion in the tags edit box. 
 
