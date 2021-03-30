@@ -22,8 +22,9 @@ The following commands are available:
 
 ### `new_set`
 | **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
+|:----------------|:-------------------------------------------|
 | **Status 200**  | Content-Type: application/json             |
-| .               | HTTP request type: `GET`                   |
+|                 | HTTP request type: `GET`                   |
 
 `new_set` initializes a new data set. It is necessary to call this function before any other. It responds with a `session_id` that must be used for all other commands.
 
@@ -39,8 +40,9 @@ The function returns the `session_id`.
 
 ### `set_title`
 | **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
+|:----------------|:-------------------------------------------|
 | **Status 200**  | Content-Type: application/json             |
-| .               | HTTP request type: `POST`                  |
+|                 | HTTP request type: `POST`                  |
 
 `set_title` saves the title for the recipe.
 
@@ -57,7 +59,20 @@ The function returns the `session_id`.
 
 
 ### `get_available_tags`
-fasdfas
+| **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
+|:----------------|:-------------------------------------------|
+| **Status 200**  | Content-Type: application/json             |
+|                 | HTTP request type: `GET`                   |
+
+Get available tags to be used for auto-completion in the tags edit box. 
+
+#### Function Call
+No parameters necessary
+
+#### Function Return
+| **Attribute**   | **Type**             | **Description**                                     |
+|:----------------|:---------------------|-----------------------------------------------------|
+| `tags`          | array of `string`    | Each array element is one tag                       |
 
 ### `set_tags`
 
