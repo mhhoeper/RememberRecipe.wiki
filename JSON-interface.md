@@ -1,30 +1,47 @@
 # JSON interface
-This page describes the JSON interface for the RememberRecipe android app. 
+This page describes the JSON interface for the RememberRecipe android app. The API's address is `https://recipe.dns-cloud.net/new/<command>`.
 
 ## Command overview
 The following commands are available:
 
-| **Command**                | **Description**                     |
-|:---------------------------|:------------------------------------|
-|[`new_set`](#new_set)                   | Initialize new dataset and create `session_id` for further operations. |
-|`set_title`                 | Set title of recipe. |
-|`get_available_tags`        | Get list of known tags. They could be used for auto-completion. |
-|`set_tags`                  | Set tags for recipe. |
-|`set_rating`                | Set rating for recipe. |
-|`set_reference`             | Set reference of recipe. E.g. book, page, ... |
-|`get_available_ingredients` | Get list of known ingredients. They could be used for auto-completion. |
-|`set_ingredients`           | Set ingredients of recipe. |
-|`add_photo`                 | Add a photo for this recipe. |
-|`remove_photo`              | Remove one of the saved photos. |
-|`move_photo`                | Change order of photos. |
-|`read_back_data`            | Read all data that is stored for the `session_id` including the photos. |
+| **Command**                                             | **Description**                                                         |
+|:--------------------------------------------------------|:------------------------------------------------------------------------|
+|[`new_set`](#new_set)                                    | Initialize new dataset and create `session_id` for further operations.  |
+|[`set_title`](#set_title)                                | Set title of recipe.                                                    |
+|[`get_available_tags`](#get_available_tags)              | Get list of known tags. They could be used for auto-completion.         |
+|[`set_tags`](#set_tags)                                  | Set tags for recipe.                                                    |
+|[`set_rating`](#set_rating)                              | Set rating for recipe.                                                  |
+|[`set_reference`](#set_reference)                        | Set reference of recipe. E.g. book, page, ...                           |
+|[`get_available_ingredients`](get_available_ingredients) | Get list of known ingredients. They could be used for auto-completion.  |
+|[`set_ingredients`](#set_ingredients)                    | Set ingredients of recipe.                                              |
+|[`add_photo`](#add_photo)                                | Add a photo for this recipe.                                            |
+|[`remove_photo`](#remove_photo)                          | Remove one of the saved photos.                                         |
+|[`move_photo`](#move_photo)                              | Change order of photos.                                                 |
+|[`read_back_data`](#read_back_data)                      | Read all data that is stored for the `session_id` including the photos. |
 
 
 ### `new_set`
-fasdfas
+| **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
+| **Status 200**  | Content-Type: application/json             |
+|                 | HTTP request type: `GET`                   |
+
+`new_set` initializes a new data set. It is necessary to call this function before any other. It responds with a `session_id` that must be used for all other commands.
+
+#### Function Call
+No Attributes required.
+
+#### Function Returns
+The function returns the `session_id`.
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `session_id`    | `integer`   | The id for this session to use in further commands. |
+
 
 ### `set_title`
-asdfasdf
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`. | The ID returned by `new_set` |
+
 
 ### `get_available_tags`
 fasdfas
