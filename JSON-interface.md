@@ -23,7 +23,7 @@ The following commands are available:
 ### `new_set`
 | **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
 | **Status 200**  | Content-Type: application/json             |
-|                 | HTTP request type: `GET`                   |
+| .               | HTTP request type: `GET`                   |
 
 `new_set` initializes a new data set. It is necessary to call this function before any other. It responds with a `session_id` that must be used for all other commands.
 
@@ -38,9 +38,22 @@ The function returns the `session_id`.
 
 
 ### `set_title`
+| **Example URL** | `https://recipe.dns-cloud.net/new/new_set` |
+| **Status 200**  | Content-Type: application/json             |
+| .               | HTTP request type: `POST`                  |
+
+`set_title` saves the title for the recipe.
+
+#### Function Call
 | **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
 |:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
-| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`. | The ID returned by `new_set` |
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `title`         | `string`    | always       | The title for this recipe                      | any                          |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
 
 
 ### `get_available_tags`
