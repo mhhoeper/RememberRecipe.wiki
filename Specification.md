@@ -18,7 +18,7 @@ This page contains the specification for the RememberRecipe android app. The req
 ### Title
 `Title_001` The title shall be editable.
 
-`Title_002` The title shall be stored to [[JSON interface]] at least when focus leaves the element or the app is closed.
+`Title_002` The title shall be stored to the `set_title` function of the [[JSON interface]] at least when focus leaves the element or the app is closed.
 
 `Title_003` The title shall be capable of at least 256 characters.
 
