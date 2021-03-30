@@ -8,6 +8,8 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_003` On pressing the plus sign the app shall behave like a new start (see section Start). 
 
+`UI_004` All elements shall be stored as UTF-8.
+
 ### Start
 `Start_001` Upon start of the android app the initialization by using `new_set` in [[JSON interface]] shall be called.
 
@@ -18,21 +20,57 @@ This page contains the specification for the RememberRecipe android app. The req
 ### Title
 `Title_001` The title shall be editable.
 
-`Title_002` The title shall be stored to the `set_title` function of the [[JSON interface]] at least when focus leaves the element or the app is closed.
+`Title_002` The title shall be stored to the `set_title` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
 
-`Title_003` The title shall be capable a length of at least 256 characters.
-
-`Title_004` The title shall be stored and displayed in UTF-8.
+`Title_003` The title shall be capable of a length of at least 256 characters.
 
 ### Photo
 
 ### Tags
+`Tags_001` The tags shall be editable.
+
+`Tags_002` The tags shall support auto-completion with those tags delivered by the `get_available_tags` function of the [[JSON Interface]].
+
+`Tags_003` The tags auto-completion shall be case-insensitive.
+
+`Tags_004` The tags shall allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
+
+`Tags_005` The tags shall be stored to the `set_tags` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+
+`Tags_006' The tags shall be capable of a length of at least 256 characters.
 
 ### Rating
+`Rating_001` The rating shall be selectable.
+
+`Rating_002` The rating shall be shown as stars.
+
+`Rating_003` Touching a star sets the appropriate rating.
+
+`Rating_004` The rating shall be stored to the `set_rating` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds. 
 
 ### References
+`Ref_001` The references field shall be editable.
+
+`Ref_002` The references field shall be stored to the `set_reference` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+
+`Ref_003` The reference field shall be capable of a length of at least 256 characters.
+
+TODO: allow display two lines, scrollable
 
 ### Ingredients
+`Ingr_001` The ingredients shall be editable.
+
+`Ingr_002` The ingredients shall support auto-completion with those ingredients delivered by the `get_available_ingredients` function of the [[JSON Interface]].
+
+`Ingr_003` The ingredients auto-completion shall be case-insensitive.
+
+`Ingr_004` The ingredients shall allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
+
+`Ingr_005` The ingredients shall be stored to the `set_ingredients` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+
+`Ingr_006' The ingredients shall be capable of a length of at least 1024 characters.
+
+TODO: Multi line element, scrollable
 
 ## Build Process
 
