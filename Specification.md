@@ -33,7 +33,15 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Photo_004` Full screen photo display shall support zoom and pan.
 
-`Photo_005` 
+`Photo_005` It shall be possible to exit full screen photo display.
+
+`Photo_006` One additional element in the photo list shall be used to allow adding a new photo. When starting the app, there is no photo added and this additional element would be the only one displayed.
+
+`Photo_007` Adding a new photo shall be possible by taking one with the device's camera or by choosing one from the gallery.
+
+`Photo_008` The new photo shall be stored to the `add_photo` function of the [[JSON interface]] 
+
+`Photo_009` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue in order not to let the user wait and to keep 
 
 ### Tags
 `Tags_001` The tags shall be editable.
