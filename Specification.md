@@ -10,6 +10,16 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_004` All elements shall be stored as UTF-8.
 
+`UI_005` A UI kit should be used.
+
+`UI_006` It an UI kit is used, it shall be open source.
+
+`UI_007` For all texts displayed in the app a single file containing all the texts shall be used. This allows changing the language later.
+
+`UI_008` The language file shall be UTF-8.
+
+`UI_009` The language used shall be English.
+
 ### Start
 `Start_001` Upon start of the android app the initialization by using `new_set` in [[JSON interface]] shall be called.
 
@@ -27,7 +37,7 @@ This page contains the specification for the RememberRecipe android app. The req
 ### Photo
 `Photo_001` The photos shall be shown in horizontal order.
 
-'Photo_002` Scrolling the photos horizontally shall be possible by swipe.
+'Photo_002` Scrolling the photos horizontally shall be possible by swiping left and right.
 
 `Photo_003` Clicking a photo shall show its content full screen.
 
@@ -41,7 +51,19 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Photo_008` The new photo shall be stored to the `add_photo` function of the [[JSON interface]].
 
-`Photo_009` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue inside the app in order not to let the user wait and to maintain consistency with the database behind the [[JSON interface]].
+`Photo_009` The photo shall be stored to the `add_photo` function in its original size.
+
+`Photo_010` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue inside the app in order not to let the user wait and to maintain consistency with the database behind the [[JSON interface]].
+
+`Photo_011` The app shall support at least 32 photos.
+
+`Photo_012` It shall be possible to delete photos.
+
+`Photo_013` On deletion of a photo the function `remove_photo` of the [[JSON interface]] shall be called.
+
+`Photo_014` It shall be possible to change the order of the photos by moving one to another position.
+
+`Photo_015` On rearrangement of one photo the function `move_photo` of the [[JSON interface]] shall be called.
 
 ### Tags
 `Tags_001` The tags shall be editable.
@@ -95,14 +117,33 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Ingr_005` The ingredients shall be scrollable if it contains more text.
 
-## Build Process
+## Development Process
+`Dev_001` The development of the app shall be performed in this github repository.
 
-## Language
+## Build Process
+`Build_001` The build process shall work on source files.
+
+`Build_002` The build process shall produce an installable APK.
+
+`Build_003` The tools necessary for build process shall be open source.
+
+TODO: Build process completely on Linux from source to APK possible?
 
 ## Testing
+`Test_001` The test tools shall be open source.
+
+TODO: Automated user interface test for android possible?
 
 ## Code Metric
+`Code_001` One file of code shall not exceed 100 lines of code.
 
 ## Documentation
+`Doc_001` The code documentation shall be in English language.
 
-## Feedback
+`Doc_002` Each file in the project shall be documented in descriptive text at its beginning with at least 400 characters. This does not include parameter or variable description.
+
+`Doc_003` Each function shall be documented in descriptive text with at least 200 characters. This does not include parameter or variable description.
+
+`Doc_004` Each function description shall include descriptive text of each parameter.
+
+`Doc_005` For ten lines of code shall be documented at an average of 100 characters.
