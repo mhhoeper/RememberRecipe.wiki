@@ -59,11 +59,11 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Photo_012` It shall be possible to delete photos.
 
-`Photo_013` On deletion of a photo the function `remove_photo` of the [[JSON interface]] shall be called.
+`Photo_013` On deletion of a photo the function `remove_photo` of the [[JSON interface]] shall be called. Good to know: The `photo_no` of all photos of the current `session_id` with a higher `photo_no` than the deleted one is decremented. Such, there is no gap in the photo numeration.
 
 `Photo_014` It shall be possible to change the order of the photos by moving one to another position.
 
-`Photo_015` On rearrangement of one photo the function `move_photo` of the [[JSON interface]] shall be called.
+`Photo_015` On rearrangement of one photo the function `move_photo` of the [[JSON interface]] shall be called. Good to know: The photos are not exchanged on the move command. The moving photo creates a gap in the photo numeration, all affected photos move one position to fill this gap. This creates a new gap at the target position of the moving photo and this is the new `photo_no` of the moving photo.
 
 ### Tags
 `Tags_001` The tags shall be editable.
