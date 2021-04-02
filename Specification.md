@@ -2,21 +2,44 @@
 This page contains the specification for the RememberRecipe android app. The requirements of this specification are marked with the unique id `<tag>_<no>`.
 
 ## User Interface
-`UI_001` The app shall be realized with two screens.
+`UI_001` The app shall be realized with two screens: the recipe recording screen and the camera screen.
 
-`UI_002` The first screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients.
+`UI_002` All elements shall be stored as UTF-8.
 
-`UI_003` The first screen shall be scrollable as the elements do not fit on small mobile screens.
+`UI_003` The standard android UI shall be used.
 
-`UI_004` 
+### Recipe Recording Screen
+`UI_101` The recipe recording screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients.
 
-`UI_002` The app shall show a plus sign in its top right corner.
+`UI_102` The screen shall be scrollable as the elements do not fit on small mobile screens.
 
-`UI_003` On pressing the plus sign the app shall behave like a new start (see section Start). 
+`UI_103` The screen shall offer a standard main menu.
 
-`UI_004` All elements shall be stored as UTF-8.
+`UI_104` The main menu shall have the entry 'New Recipe'.
 
-`UI_005` The standard android UI shall be used.
+`UI_105` On pressing the menu entry 'New Recipe' the app shall behave like a new start (see section Start). 
+
+`UI_106` The screen shall show a camera button (Floating Action Button) at the lower right of the screen.
+
+`UI_107` On pressing the camera button, the camera screen shall open.
+
+For requirements of the title, photo, tags, rating, reference and ingredients, see below.
+
+### Camera Screen
+`UI_201` The camera screen shall show the camera image and two buttons: Take Picture and Cancel
+
+`UI_202` For realizing the camera screen the code https://github.com/ravi8x/AndroidCamera should be used. Equivalent implementations are also possible.
+
+`UI_203` On pressing the Take Picture button a photo shall be taken and stored in such way, it can be shown in the image slider on the main screen (see secion Photo Slider).
+
+`UI_204` After the photo is stored the app shall call the `add_photo` function of the [[JSON interface]].
+
+`UI_205` The photo shall be stored to the `add_photo` function in its original size.
+
+`UI_206` After the photo is stored to the `add_photo` function the app shall go back to the recipe recording screen.
+
+`UI_207` On pressing the Cancel button the app shall go back to the recipe recording screen without storing a photo.
+
 
 ### Start
 `Start_001` Upon start of the android app the initialization by using `new_set` in [[JSON interface]] shall be called.
@@ -25,6 +48,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Start_003` On start the title, tags, reference and ingredients fields shall be empty, no photos shall be shown and the rating shall be set to zero stars
 
+
 ### Title
 `Title_001` The title shall be editable.
 
@@ -32,26 +56,15 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Title_003` The title shall be capable of a length of at least 256 characters.
 
-### Photo
-`Photo_001` The photos shall be shown in horizontal order.
 
-`Photo_002` Scrolling the photos horizontally shall be possible by swiping left and right.
+### Photo Slider
+`Photo_001` The stored photos shall be shown in the Photo Slider.
 
-`Photo_003` Clicking a photo shall show its content full screen.
+`Photo_002` The library https://github.com/smarteist/Android-Image-Slider should be used, or something equivalent.
 
-`Photo_004` Full screen photo display shall support zoom and pan.
 
-`Photo_005` It shall be possible to exit full screen photo display.
 
-`Photo_006` One additional element in the photo list shall be used to allow adding a new photo. When starting the app, there is no photo added and this additional element would be the only one displayed.
 
-`Photo_007` Adding a new photo shall be possible by taking one with the device's camera or by choosing one from the gallery.
-
-`Photo_008` The new photo shall be stored to the `add_photo` function of the [[JSON interface]].
-
-`Photo_009` The photo shall be stored to the `add_photo` function in its original size.
-
-`Photo_010` All photo functions (`add_photo`, `remove_photo` and `move_photo`) shall operate asynchronously with a queue inside the app in order not to let the user wait and to maintain consistency with the database behind the [[JSON interface]].
 
 `Photo_011` The app shall support at least 32 photos.
 
