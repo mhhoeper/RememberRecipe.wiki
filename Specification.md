@@ -1,6 +1,7 @@
 # Project Specification for Step 1 (Recording of Recipes)
 This page contains the specification for the RememberRecipe android app. The requirements of this specification are marked with the unique id `<tag>_<no>`.
 
+
 ## User Interface
 `UI_001` The app shall be realized with two screens: the recipe recording screen and the camera screen.
 
@@ -8,8 +9,9 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_003` The standard android UI shall be used.
 
+
 ### Recipe Recording Screen
-`UI_101` The recipe recording screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients.
+`UI_101` The recipe recording screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients. For requirements for the title, photo, tags, rating, reference and ingredients, see further below.
 
 `UI_102` The screen shall be scrollable as the elements do not fit on small mobile screens.
 
@@ -23,7 +25,8 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_107` On pressing the camera button, the camera screen shall open.
 
-For requirements of the title, photo, tags, rating, reference and ingredients, see below.
+There is a wireframe of this screen available on https://wireframe.cc/rxutQv
+
 
 ### Camera Screen
 `UI_201` The camera screen shall show the camera image and two buttons: Take Picture and Cancel
@@ -39,6 +42,8 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 `UI_206` After the photo is stored to the `add_photo` function the app shall go back to the recipe recording screen.
 
 `UI_207` On pressing the Cancel button the app shall go back to the recipe recording screen without storing a photo.
+
+There is a wireframe of this screen available on https://wireframe.cc/IyE43d
 
 
 ### Start
@@ -80,6 +85,7 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 
 `Tags_007` The tags shall be capable of a length of at least 256 characters.
 
+
 ### Rating
 `Rating_001` The rating shall be selectable.
 
@@ -90,6 +96,7 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 `Rating_004` Touching a star sets the appropriate rating.
 
 `Rating_005` The rating shall be stored to the `set_rating` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds. 
+
 
 ### References
 `Ref_001` The references field shall be editable.
@@ -121,6 +128,7 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 
 `Ingr_009` The ingredients shall be scrollable if it contains more text.
 
+
 ## Development and Build Process
 `Dev_001` The development of the app and all its configurations shall be performed in this github repository.
 
@@ -136,8 +144,10 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 ## Testing
 Testing will be performed manually. At least one test for each requirement will be performed.
 
+
 ## Code Metric
 `Code_001` One file of code shall not exceed 100 lines of code.
+
 
 ## Documentation
 `Doc_001` The code documentation shall be in English language.
