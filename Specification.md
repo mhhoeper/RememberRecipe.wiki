@@ -2,7 +2,13 @@
 This page contains the specification for the RememberRecipe android app. The requirements of this specification are marked with the unique id `<tag>_<no>`.
 
 ## User Interface
-`UI_001` The app's user interface shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients.
+`UI_001` The app shall be realized with two screens.
+
+`UI_002` The first screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients.
+
+`UI_003` The first screen shall be scrollable as the elements do not fit on small mobile screens.
+
+`UI_004` 
 
 `UI_002` The app shall show a plus sign in its top right corner.
 
@@ -10,15 +16,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_004` All elements shall be stored as UTF-8.
 
-`UI_005` A UI kit should be used.
-
-`UI_006` It an UI kit is used, it shall be open source.
-
-`UI_007` For all texts displayed in the app a single file containing all the texts shall be used. This allows changing the language later.
-
-`UI_008` The language file shall be UTF-8.
-
-`UI_009` The language used shall be English.
+`UI_005` The standard android UI shall be used.
 
 ### Start
 `Start_001` Upon start of the android app the initialization by using `new_set` in [[JSON interface]] shall be called.
@@ -117,24 +115,20 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `Ingr_005` The ingredients shall be scrollable if it contains more text.
 
-## Development Process
-`Dev_001` The development of the app shall be performed in this github repository.
+## Development and Build Process
+`Dev_001` The development of the app and all its configurations shall be performed in this github repository.
 
-## Build Process
-`Build_001` The build process shall work on source files.
+`Dev_002` Android Studio shall be taken as development environment.
 
-`Build_002` The build process shall produce an installable APK.
+`Dev_003` Java shall be used as programming language.
 
-`Build_003` The tools necessary for build process shall be open source.
+`Dev_004` The build process shall work on source files.
 
-TODO: Build process completely on Linux from source to APK possible?
+`Dev_005` The build process shall produce an installable APK.
+
 
 ## Testing
-`Test_001` The test tools shall be open source.
-
-`Test_002` The test shall include usage of [[JSON interface]]. Use the function `read_back_data` for checking correct usage.
-
-TODO: Automated user interface test for android in Linux possible?
+Testing will be performed manually. At least one test for each requirement will be performed.
 
 ## Code Metric
 `Code_001` One file of code shall not exceed 100 lines of code.
