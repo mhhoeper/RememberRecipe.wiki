@@ -75,24 +75,125 @@ No parameters necessary
 | `tags`          | array of `string`    | Each array element is one tag                       |
 
 ### `set_tags`
+| **Example URL** | `https://recipe.dns-cloud.net/new/set_tags`  |
+|:----------------|:---------------------------------------------|
+| **Status 200**  | Content-Type: application/json               |
+|                 | HTTP request type: `POST`                    |
+
+`set_tags` saves the tags for the recipe.
+
+#### Function Call
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `tags`          | `string`    | always       | The tags in a single string                    | any                          |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
+
 
 ### `set_rating`
+| **Example URL** | `https://recipe.dns-cloud.net/new/set_rating`  |
+|:----------------|:-----------------------------------------------|
+| **Status 200**  | Content-Type: application/json                 |
+|                 | HTTP request type: `POST`                      |
+
+`set_rating` saves the rating for the recipe.
+
+#### Function Call
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `rating`        | `integer`   | always       | The rating for the recipe                      | `0` to `5`                   |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
+
 
 ### `set_reference`
+| **Example URL** | `https://recipe.dns-cloud.net/new/set_reference`  |
+|:----------------|:--------------------------------------------------|
+| **Status 200**  | Content-Type: application/json                    |
+|                 | HTTP request type: `POST`                         |
+
+`set_reference` saves the reference, i.e. cooking book, page, for the recipe.
+
+#### Function Call
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `reference`     | `string`    | always       | The reference in a single string               | any                          |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
+
 
 ### `get_available_ingredients`
+| **Example URL** | `https://recipe.dns-cloud.net/new/get_available_ingredients` |
+|:----------------|:-------------------------------------------------------------|
+| **Status 200**  | Content-Type: application/json                               |
+|                 | HTTP request type: `GET`                                     |
+
+Get available ingredients to be used for auto-completion in the ingredients edit box. 
+
+#### Function Call
+No parameters necessary
+
+#### Function Return
+| **Attribute**   | **Type**             | **Description**                                     |
+|:----------------|:---------------------|-----------------------------------------------------|
+| `ingredients`   | array of `string`    | Each array element is one known ingredient          |
 
 ### `set_ingredients`
+| **Example URL** | `https://recipe.dns-cloud.net/new/set_ingredients`  |
+|:----------------|:----------------------------------------------------|
+| **Status 200**  | Content-Type: application/json                      |
+|                 | HTTP request type: `POST`                           |
+
+`set_ingredients` saves the ingredients for the recipe.
+
+#### Function Call
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `ingredients`   | `string`    | always       | The ingredients in a single string             | any                          |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
+
 
 ### `add_photo`
+| **Example URL** | `https://recipe.dns-cloud.net/new/add_photo`        |
+|:----------------|:----------------------------------------------------|
+| **Status 200**  | Content-Type: application/json                      |
+|                 | HTTP request type: `POST`                           |
+
+`add_photo` saves a photo for the recipe.
+
+#### Function Call
+| **Attribute**   | **Type**    | **Appears**  | **Description**                                | **Possible Values**          |
+|:----------------|:------------|:-------------|:-----------------------------------------------|:-----------------------------|
+| `session_id`    | `integer`   | always       | The id for this session returned by `new_set`  | The ID returned by `new_set` |
+| `photodata`     | `string`    | always       | The binary photo data converted into base64. Only JPEG is supported at the moment | any                          |
+
+#### Function Return
+| **Attribute**   | **Type**    | **Description**                                     |
+|:----------------|:------------|-----------------------------------------------------|
+| `status`        | `string`    | Returns `ok` if ok or error message                 |
 
 ### `remove_photo`
+TBD
 
 ### `move_photo`
+TBD
 
 ### `read_back_data`
-
-
-
-Examples of JSON specifications:
-* https://github.com/4chan/4chan-API
+TBD
