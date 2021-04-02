@@ -62,32 +62,23 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 
 `Photo_002` The library https://github.com/smarteist/Android-Image-Slider should be used, or something equivalent.
 
+`Photo_003` The app shall support at least 32 photos.
 
-
-
-
-`Photo_011` The app shall support at least 32 photos.
-
-`Photo_012` It shall be possible to delete photos.
-
-`Photo_013` On deletion of a photo the function `remove_photo` of the [[JSON interface]] shall be called. Good to know: The `photo_no` of all photos of the current `session_id` with a higher `photo_no` than the deleted one is decremented. Such, there is no gap in the photo numeration.
-
-`Photo_014` It shall be possible to change the order of the photos by moving one to another position.
-
-`Photo_015` On rearrangement of one photo the function `move_photo` of the [[JSON interface]] shall be called. Good to know: The photos are not exchanged on the move command. The moving photo creates a gap in the photo numeration, all affected photos move one position to fill this gap. This creates a new gap at the target position of the moving photo and this is the new `photo_no` of the moving photo.
 
 ### Tags
 `Tags_001` The tags shall be editable.
 
 `Tags_002` The tags shall support auto-completion with those tags delivered by the `get_available_tags` function of the [[JSON Interface]].
 
-`Tags_003` The tags auto-completion shall be case-insensitive.
+`Tags_003` The library https://github.com/natario1/Autocomplete should be used, or something equivalent.
 
-`Tags_004` The tags shall allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
+`Tags_004` The tags auto-completion should be case-insensitive.
 
-`Tags_005` The tags shall be stored to the `set_tags` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+`Tags_005` The tags should allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
 
-`Tags_006` The tags shall be capable of a length of at least 256 characters.
+`Tags_006` The tags shall be stored to the `set_tags` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+
+`Tags_007` The tags shall be capable of a length of at least 256 characters.
 
 ### Rating
 `Rating_001` The rating shall be selectable.
@@ -116,17 +107,19 @@ For requirements of the title, photo, tags, rating, reference and ingredients, s
 
 `Ingr_002` The ingredients shall support auto-completion with those ingredients delivered by the `get_available_ingredients` function of the [[JSON Interface]].
 
-`Ingr_003` The ingredients auto-completion shall be case-insensitive.
+`Ingr_003` The library https://github.com/natario1/Autocomplete should be used, or something equivalent.
 
-`Ingr_004` The ingredients shall allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
+`Ingr_004` The ingredients auto-completion should be case-insensitive.
 
-`Ingr_005` The ingredients shall be stored to the `set_ingredients` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
+`Ingr_005` The ingredients should allow free text, non-auto-completion-elements, multiple words and multiple auto-completion words.
 
-`Ingr_006` The ingredients shall be capable of a length of at least 1024 characters.
+`Ingr_006` The ingredients shall be stored to the `set_ingredients` function of the [[JSON interface]] at least when focus leaves the element or the app is closed or the time period after the last change exceeds five seconds.
 
-`Ingr_004` The ingredients shall display four lines.
+`Ingr_007` The ingredients shall be capable of a length of at least 1024 characters.
 
-`Ingr_005` The ingredients shall be scrollable if it contains more text.
+`Ingr_008` The ingredients shall display four lines.
+
+`Ingr_009` The ingredients shall be scrollable if it contains more text.
 
 ## Development and Build Process
 `Dev_001` The development of the app and all its configurations shall be performed in this github repository.
