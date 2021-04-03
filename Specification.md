@@ -152,4 +152,4 @@ Testing will be performed manually. At least one test for each requirement will 
 
 `Doc_004` Each function description shall include descriptive text for each parameter.
 
-`Doc_005` For ten lines of code shall be documented at an average of 100 characters.
+`Doc_005` At an average, ten lines of code shall be documented with 100 characters.
