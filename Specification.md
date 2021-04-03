@@ -33,7 +33,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_111` After the photo is stored to the `add_photo` function the app shall go back to the recipe recording screen.
 
-`UI_112` The app shall show the taken photo in the PhotoSlider (see below).
+`UI_112` The app shall show the taken photo in the Photo Slider (see section Photo Slider).
 
 There is a wireframe of this screen available on https://wireframe.cc/rxutQv
 
