@@ -9,6 +9,8 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_003` The standard android UI shall be used.
 
+`UI_004` All displayed strings shall be stored in the strings resource file, e.g. for later translation.
+
 
 ### Recipe Recording Screen
 `UI_101` The recipe recording screen shall show the following elements in the given order in vertical order: title, photo, tags, rating, reference and ingredients. For requirements for the title, photo, tags, rating, reference and ingredients, see further below.
@@ -23,7 +25,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_106` The screen shall show a camera button (Floating Action Button) at the lower right of the screen.
 
-`UI_107` On pressing the camera button, a photo shall be taken with the built-in camera app.
+`UI_107` On pressing the camera button, the built-in camera app shall open in order to take a photo with the rear camera.
 
 `UI_108` A full-resolution image shall be stored.
 
