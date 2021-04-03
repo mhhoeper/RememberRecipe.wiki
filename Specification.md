@@ -75,7 +75,7 @@ There is a wireframe of this screen available on https://wireframe.cc/IyE43d
 
 `Tags_002` The tags shall support auto-completion with those tags delivered by the `get_available_tags` function of the [[JSON Interface]].
 
-`Tags_003` The library https://github.com/natario1/Autocomplete should be used, or something equivalent.
+`Tags_003` The android class MultiAutoCompleteTextView should be used, or something equivalent.
 
 `Tags_004` The tags auto-completion should be case-insensitive.
 
@@ -114,7 +114,7 @@ There is a wireframe of this screen available on https://wireframe.cc/IyE43d
 
 `Ingr_002` The ingredients shall support auto-completion with those ingredients delivered by the `get_available_ingredients` function of the [[JSON Interface]].
 
-`Ingr_003` The library https://github.com/natario1/Autocomplete should be used, or something equivalent.
+`Ingr_003` The android class MultiAutoCompleteTextView should be used, or something equivalent.
 
 `Ingr_004` The ingredients auto-completion should be case-insensitive.
 
@@ -136,9 +136,11 @@ There is a wireframe of this screen available on https://wireframe.cc/IyE43d
 
 `Dev_003` Java shall be used as programming language.
 
-`Dev_004` The build process shall work on source files.
+`Dev_004` The app shall run on Android 8.0 (Oreo).
 
-`Dev_005` The build process shall produce an installable APK.
+`Dev_005` The build process shall work on source files.
+
+`Dev_006` The build process shall produce an installable APK.
 
 
 ## Testing
