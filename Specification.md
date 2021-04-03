@@ -3,7 +3,7 @@ This page contains the specification for the RememberRecipe android app. The req
 
 
 ## User Interface
-`UI_001` The app shall be realized with two screens: the recipe recording screen and the camera screen.
+`UI_001` The app shall be realized with one screens (recipe recording screen).
 
 `UI_002` All elements shall be stored as UTF-8.
 
@@ -23,27 +23,19 @@ This page contains the specification for the RememberRecipe android app. The req
 
 `UI_106` The screen shall show a camera button (Floating Action Button) at the lower right of the screen.
 
-`UI_107` On pressing the camera button, the camera screen shall open.
+`UI_107` On pressing the camera button, a photo shall be taken with the built-in camera app.
+
+`UI_108` A full-resolution image shall be stored.
+
+`UI_109` After the photo is stored the app shall call the `add_photo` function of the [[JSON interface]].
+
+`UI_110` The photo shall be stored to the `add_photo` function in its original size.
+
+`UI_111` After the photo is stored to the `add_photo` function the app shall go back to the recipe recording screen.
+
+`UI_112` The app shall show the taken photo in the PhotoSlider (see below).
 
 There is a wireframe of this screen available on https://wireframe.cc/rxutQv
-
-
-### Camera Screen
-`UI_201` The camera screen shall show the camera image and two buttons: Take Picture and Cancel
-
-`UI_202` For realizing the camera screen the code https://github.com/ravi8x/AndroidCamera should be used. Equivalent implementations are also possible.
-
-`UI_203` On pressing the Take Picture button a photo shall be taken and stored in such way, it can be shown in the image slider on the main screen (see secion Photo Slider).
-
-`UI_204` After the photo is stored the app shall call the `add_photo` function of the [[JSON interface]].
-
-`UI_205` The photo shall be stored to the `add_photo` function in its original size.
-
-`UI_206` After the photo is stored to the `add_photo` function the app shall go back to the recipe recording screen.
-
-`UI_207` On pressing the Cancel button the app shall go back to the recipe recording screen without storing a photo.
-
-There is a wireframe of this screen available on https://wireframe.cc/IyE43d
 
 
 ### Start
